@@ -1,5 +1,5 @@
 {
-    "version": "2.4.3",
+    "version": "2.4.4",
     "description": "The open source AI coding agent. (v2)",
     "homepage": "https://opencode.ai/v2",
     "license": "MIT",
@@ -10,12 +10,12 @@
     "pre_install": "$v = (opencode --version 2>$null | Select-Object -First 1); if ($v -match '^(\\d+)\\.(\\d+)\\.(\\d+)') { $cur = \"$($Matches[1]).$($Matches[2]).$($Matches[3])\"; if ([int]$Matches[1] -lt 2) { Write-Host \"opencode v$cur is already installed.\"; Write-Host 'The v2 configuration is incompatible with v1. Please run ''scoop uninstall opencode'' first.'; Write-Host 'See https://opencode.ai/v2/docs/migrate-v1/ for migration steps.'; exit 1 } }",
     "architecture": {
         "64bit": {
-            "url": "https://opencode.ai/files/bin/2.4.3/opencode-windows-x64.zip",
-            "hash": "4b78df40b66b70bb1f7c02690294d4a0467c38f4563b2f35309b402bc77ad92d"
+            "url": "https://opencode.ai/files/bin/2.4.4/opencode-windows-x64.zip",
+            "hash": "17b890858f5d13a1adca08bacaf866d15baa63c46cf68ff9309493989a7ffa2d"
         },
         "arm64": {
-            "url": "https://opencode.ai/files/bin/2.4.3/opencode-windows-arm64.zip",
-            "hash": "60318d6b6eaf8d5d11d76553452fe0fa516b4c1068843344ab13550b4afb7651"
+            "url": "https://opencode.ai/files/bin/2.4.4/opencode-windows-arm64.zip",
+            "hash": "49cad4a0b338f173e17f559d6f12bcce121d5615ac331a98eaff5056f8b83dfb"
         }
     },
     "bin": [
