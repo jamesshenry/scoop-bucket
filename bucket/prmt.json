@@ -1,12 +1,12 @@
 {
-    "version": "0.7.0",
+    "version": "0.8.1",
     "description": "A command-line tool for prompt management.",
     "homepage": "https://github.com/3axap4eHko/prmt",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/3axap4eHko/prmt/releases/download/v0.7.0/prmt-x86_64-pc-windows-msvc-windows-2022.zip",
-            "hash": "e0bb4eceec7f7d9028c0cdae7afc11ffd412dcf2de185309bec347b2ba678593"
+            "url": "https://github.com/3axap4eHko/prmt/releases/download/v0.8.1/prmt-x86_64-pc-windows-msvc-windows-2022.zip",
+            "hash": "dbbd117c2002559f6115a66159a8246625fb5cc1c557bfae71a70b8f6aa68af8"
         }
     },
     "bin": "prmt.exe",
